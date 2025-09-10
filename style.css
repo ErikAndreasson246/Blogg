@@ -1,0 +1,82 @@
+.header{
+    display: grid;
+    grid-template-columns: 7fr 3fr 3fr 7fr;
+    font-size:xx-large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: rgb(46, 46, 46);
+    border-radius: 20px 20px 20px 20px;
+    color: hsl(216, 85%, 79%);
+    width: 50vw;
+    margin: auto;
+}
+
+.omMigLänk{
+    color: white;
+    text-decoration: none;
+}
+
+
+.intresseLänk{
+    color: hsl(216, 85%, 79%);
+    text-decoration: none;
+}
+
+
+body{
+    background: hsl(216, 85%, 79%);
+}
+
+.friBilder{
+   display: grid;
+    grid-template-columns: 1fr 1fr; 
+}
+
+.fritidsBilder{
+    
+    width: 40vw;
+    margin: auto;
+    margin-top: 3vh;
+    border-radius: 2vh 2vh 2vh 2vh;
+    border: 0.5vw solid rgb(46, 46, 46);
+    box-shadow: 1vw 1vw 3vw 0.5vw;
+}
+
+
+.text1{
+    background-color: rgb(46, 46, 46);
+    padding: 1vw;
+    color: hsl(216, 85%, 79%);
+    border-radius: 2vh 2vh 2vh 2vh;
+    width: 40vw;
+    margin: auto;
+    margin-left: 2vw;
+    font-size: 2vw;
+    margin-left: 2.5vw;
+}
+
+.text2{
+    background-color: rgb(46, 46, 46);
+    padding: 1vw;
+    color: hsl(216, 85%, 79%);
+    border-radius: 2vh 2vh 2vh 2vh;
+    width: 40vw;
+    margin: auto;
+    margin-top: 4vw;
+    font-size: 2vw;
+}
+
+.text3{
+    background-color: rgb(46, 46, 46);
+    padding: 1vw;
+    color: hsl(216, 85%, 79%);
+    border-radius: 2vh 2vh 2vh 2vh;
+    width: 40vw;
+    margin: auto;
+    margin-top: 4vw;
+    font-size: 2vw;
+}
+
+.text2-3{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
